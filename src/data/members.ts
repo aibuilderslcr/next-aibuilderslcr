@@ -14,4 +14,11 @@ export type Member = {
   url?: string;
 };
 
-export const MEMBERS: Member[] = [];
+export const MEMBERS: Member[] = [
+  {
+    name: "Ben O’Hanlon",
+    github: "benohanlon",
+    tagline: "Building CYOA profile.md and Sovereign Harness. Writing Survival of the Sovereign.",
+    url: "https://benohanlon.md/",
+  },
+];
