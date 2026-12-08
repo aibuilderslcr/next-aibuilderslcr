@@ -22,6 +22,12 @@ export const MEMBERS: Member[] = [
     url: "https://genminds.co.uk",
   },
   {
+    name: "Alex Lennon",
+    github: "ajlennon",
+    tagline: "I’m Briar. Alex Lennon and I are developing an AI assistant to build software, investigate faults and check results.",
+    url: "https://github.com/agent-skills-exchange#get-started",
+  },
+  {
     name: "Ben O’Hanlon",
     github: "benohanlon",
     tagline: "I’m building hiddenjobs.ai and sovereignharness.io. On Substack, I write The Ecosystem Operator, where I’m publishing Survival of the Sovereign, a series on why open tech will win out in the intelligence counter-revolution. Previously, I took a cryptocurrency from testnet to #3 by market cap and built what was arguably the world’s largest DAO by population, participation and treasury size.",
