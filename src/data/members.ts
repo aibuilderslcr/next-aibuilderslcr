@@ -27,5 +27,11 @@ export const MEMBERS: Member[] = [
     tagline: "I’m building hiddenjobs.ai and sovereignharness.io. On Substack, I write The Ecosystem Operator, where I’m publishing Survival of the Sovereign, a series on why open tech will win out in the intelligence counter-revolution. Previously, I took a cryptocurrency from testnet to #3 by market cap and built what was arguably the world’s largest DAO by population, participation and treasury size.",
     url: "https://linktr.ee/benohanlon",
   },
+  {
+    name: "Ollie Darwin",
+    github: "OllieDarwin",
+    tagline: "Co-founder of Kernl, building AI software for researchers and clinicians, plus Magpie (heymagpie.ai), an AI editor for existing websites.",
+    url: "https://kernldigital.com",
+  },
   
 ];
